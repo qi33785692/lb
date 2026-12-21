@@ -692,7 +692,7 @@
                 let rMax = CONFIG.particles.treeRadius * (1.0 - normalizedH);
                 if (rMax < 1.0) rMax = 1.0;
                 
-                const r = rMax + 3.0; 
+                const r = rMax + 2.2; 
                 const angle = normalizedH * Math.PI * 2 * loops + (Math.PI/4); 
 
                 p.posTree.set(Math.cos(angle) * r, y, Math.sin(angle) * r);
@@ -836,7 +836,7 @@
             
             frame.scale.set(width/1.2, height/1.2, 1);
 
-            const s = 0.8;
+            const s = 1.5;
             group.scale.set(s,s,s);
             
             photoMeshGroup.add(group);
